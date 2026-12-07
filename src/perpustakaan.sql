@@ -73,7 +73,9 @@ CREATE TABLE laporan (
 -- ===== Data awal =====
 INSERT INTO users (username,password,nama,peran) VALUES
  ('admin','admin123','Administrator','Admin'),
- ('petugas01','petugas123','Petugas Satu','Petugas');
+ ('petugas01','petugas123','Petugas Satu','Petugas'),
+ ('barkana','setiadi11','Petugas Dua','Petugas'),
+ ('rani12','rani666','Administrator kedua','Admin');
 
 INSERT INTO kategori (nama_kategori) VALUES
  ('Teknologi'),
