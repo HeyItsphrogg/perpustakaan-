@@ -75,17 +75,40 @@ INSERT INTO users (username,password,nama,peran) VALUES
  ('admin','admin123','Administrator','Admin'),
  ('petugas01','petugas123','Petugas Satu','Petugas');
 
-INSERT INTO kategori (nama_kategori) VALUES ('Teknologi'),('Pendidikan'),('Manajemen'),('Sastra');
+INSERT INTO kategori (nama_kategori) VALUES
+ ('Teknologi'),
+ ('Pendidikan'),
+ ('Manajemen'),
+ ('Sastra'),
+ ('Sains'),
+ ('Ekonomi'),
+ ('Hukum'),
+ ('Sejarah'),
+ ('Psikologi'),
+ ('Agama');
 
 INSERT INTO buku (judul,pengarang,id_kategori,stok) VALUES
  ('Pemrograman Java','Abdul Kadir',1,10),
  ('Basis Data','Rosa A.S.',1,8),
  ('Matematika Diskrit','Rinaldi Munir',2,5),
  ('Algoritma & Pemrograman','Adi Nugroho',1,12),
- ('Sistem Informasi','Jogiyanto',3,7);
+ ('Sistem Informasi','Jogiyanto',3,7),
+ ('Jaringan Komputer','Andrew S. Tanenbaum',1,0),
+ ('Laskar Pelangi','Andrea Hirata',4,6),
+ ('Metodologi Penelitian Pendidikan','Sugiyono',2,9),
+ ('Manajemen Pemasaran','Philip Kotler',3,4),
+ ('Fisika Dasar','Halliday & Resnick',5,6),
+ ('Pengantar Ilmu Ekonomi','Sadono Sukirno',6,8),
+ ('Pengantar Ilmu Hukum','Sudikno Mertokusumo',7,5);
 
 INSERT INTO anggota (nama,jenis,alamat,telepon) VALUES
  ('Budi Santoso','Mahasiswa','Denpasar','081234567890'),
  ('Siti Aminah','Dosen','Badung','081298765432'),
  ('Agus Pratama','Umum','Gianyar','085612345678'),
- ('Made Putri','Mahasiswa','Tabanan','087812345678');
+ ('Made Putri','Mahasiswa','Tabanan','087812345678'),
+ ('Ketut Wijaya','Mahasiswa','Klungkung','081337112233'),
+ ('Ni Luh Sari','Dosen','Bangli','082144556677'),
+ ('Rizky Ramadhan','Mahasiswa','Singaraja','085233445566'),
+ ('Dewi Lestari','Umum','Karangasem','081999887766'),
+ ('Hendra Gunawan','Dosen','Jembrana','081555667788'),
+ ('Komang Ayu','Umum','Denpasar','087766554433');
